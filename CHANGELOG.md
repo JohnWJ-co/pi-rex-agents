@@ -2,6 +2,19 @@
 
 All notable changes to `pi-rex-agents` are recorded here.
 
+## 0.5.9 - 2026-12-01
+
+### Fixed
+
+- Corrected the generated `placement` documentation to match the minimized-only
+  project-role placement lock.
+
+### Verification
+
+- Rex `0.1.0-preview.26` / API revision 29: `npm run test:integration:rex`
+  passed 14/14; the full integration suite passed 24 tests with one Linux-only
+  skip.
+
 ## 0.5.8 - 2026-11-26
 
 ### Fixed
